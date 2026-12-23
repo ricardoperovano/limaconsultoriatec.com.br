@@ -218,33 +218,11 @@
                 <span class="modal-titulo">Solicitar Orçamento</span>
             </div>
             <div class="modal-body">
-                <form id="form-contato" action="https://api.vipdesk.chat/api/contact-form" method="post"
-                    data-aos="fade-up" class="form-validation form-contato segura-texto">
-                    <div class="campo-container">
-                        <label for="nome">Nome</label>
-                        <input type="text" name="nome" id="nome" maxlength="255" class="campo"
-                            placeholder="Digite seu nome" required />
-                    </div>
-                    <div class="campo-container">
-                        <label for="email">E-mail</label>
-                        <input type="email" name="email" id="email" maxlength="255" class="campo"
-                            placeholder="Digite seu e-mail" required />
-                    </div>
-                    <div class="campo-container">
-                        <label for="telefone">Telefone</label>
-                        <input type="tel" name="telefone" id="telefone" maxlength="255" class="campo telefone"
-                            placeholder="Digite seu telefone" required />
-                    </div>
-                    <div class="campo-container">
-                        <label for="mensagem">Mensagem</label>
-                        <textarea name="mensagem" id="mensagem" maxlength="1000" class="campo" rows="4"
-                            placeholder="Digite sua mensagem" required /></textarea>
-                    </div>
-                    <div class="modal-btn center">
-                        <input type="hidden" name="item" value="Lima Consultoria">
-                        <button type="submit" id="enviar" class="btn btn-primario">Enviar</button>
-                    </div>
-                </form>
+                <p style="text-align:center;margin-bottom:16px">Fale com a gente por e-mail ou telefone e solicite seu orçamento.</p>
+                <div class="btn-container btn-contato">
+                  <a href="mailto:contato@limaconsultoriatec.com.br?subject=Or%C3%A7amento%3A%20Auditoria%20de%20Processos%20Implantados%20no%20seu%20ERP" class="btn btn-primario btn-email"><i class="fas fa-envelope"></i>contato@limaconsultoriatec.com.br</a>
+                  <a href="tel:+5511999935055" class="btn btn-secundario" style="margin-top:12px"><i class="fas fa-phone fa-flip-horizontal"></i>(11) 99993-5055</a>
+                </div>
             </div>
         </div>
     </div>
