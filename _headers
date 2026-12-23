@@ -1,0 +1,6 @@
+# Endereco provisorio (workers.dev): fora do Google ate o dominio mudar.
+https://:projeto.:conta.workers.dev/*
+  X-Robots-Tag: noindex
+
+/*
+  X-Content-Type-Options: nosniff

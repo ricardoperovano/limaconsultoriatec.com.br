@@ -1,0 +1,13 @@
+{
+    "name": "limaconsultoriatec",
+    "compatibility_date": "2026-11-02",
+    // Site estatico: sem Worker, so os arquivos da raiz do repositorio.
+    // O que nao pode ir ao ar esta em .assetsignore.
+    "assets": {
+        "directory": ".",
+        // Mantem os enderecos como sao hoje (/contato.html), sem redirecionar.
+        // A pagina inicial (/) e resolvida em _redirects.
+        "html_handling": "none",
+        "not_found_handling": "none"
+    }
+}
